@@ -34,8 +34,8 @@
 
 目前有不等寬、以及等寬兩種字型，請依需求下載對應版本
 
-- [星光小熊貓體木質調 不等寬字型 1.2](https://github.com/cyberinkflow/StarPandaWoodyNotes/raw/b61e79e614f2105042b902401f1a451d936064c0/StarpandaWoodyNotes1.2.otf) 常用中文字 7000+、日文包、台羅拼音，不等寬版本
-- [星光小熊貓體木質調 等寬字型 1.2](https://github.com/cyberinkflow/StarPandaWoodyNotes/raw/b61e79e614f2105042b902401f1a451d936064c0/StarpandaWoodyNotes-mono1.2.otf) 常用中文字 7000+、日文包、台羅拼音，等寬版本
+- [星光小熊貓體木質調 不等寬字型 1.2](https://github.com/cyberinkflow/StarPandaWoodyNotes/raw/92f7420704f6ccdd35302c13988154c7b923013d/StarpandaWoodyNotes1.2.otf) 常用中文字 7000+、日文包、台羅拼音，不等寬版本
+- [星光小熊貓體木質調 等寬字型 1.2](https://github.com/cyberinkflow/StarPandaWoodyNotes/raw/92f7420704f6ccdd35302c13988154c7b923013d/StarpandaWoodyNotes-mono1.2.otf) 常用中文字 7000+、日文包、台羅拼音，等寬版本
 
 ## 📜 授權方式
 
@@ -98,6 +98,7 @@
 ### 更新紀錄
 - 2026.08.10 - 星光小熊貓體木質調 Ver. 1.0 封測中
 - 2025.08.25 - 星光小熊貓體木質調 Ver. 1.2 正式發布！
+- 2026.12.10 - 微幅勘誤，修正連字號位置、新增網友許願字，有需要的朋友請重新下載 1.2 版
 
 ### 未來預定
 - 完成本土漢字包
