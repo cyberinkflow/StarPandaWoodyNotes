@@ -34,7 +34,7 @@
 
 目前有不等寬、以及等寬兩種字型，請依需求下載對應版本
 
-- [星光小熊貓體木質調 不等寬字型 1.2](https://github.com/cyberinkflow/StarPandaWoodyNotes/raw/92f7420704f6ccdd35302c13988154c7b923013d/StarpandaWoodyNotes1.2.otf) 常用中文字 7000+、日文包、台羅拼音，不等寬版本
+- [星光小熊貓體木質調 不等寬字型 1.2](https://github.com/cyberinkflow/StarPandaWoodyNotes/raw/217fa015095edabb82d98a9438da7e5c1e87cc72/StarpandaWoodyNotes1.2.otf) 常用中文字 7000+、日文包、台羅拼音，不等寬版本
 - [星光小熊貓體木質調 等寬字型 1.2](https://github.com/cyberinkflow/StarPandaWoodyNotes/raw/92f7420704f6ccdd35302c13988154c7b923013d/StarpandaWoodyNotes-mono1.2.otf) 常用中文字 7000+、日文包、台羅拼音，等寬版本
 
 ## 📜 授權方式
